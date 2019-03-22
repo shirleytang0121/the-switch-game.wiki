@@ -1,0 +1,35 @@
+
+.. image:: picture.jpg         
+   :target: https://github.com/shirleytang0121/canvas/blob/master/1.jpg
+
+
++--------------------------------+-----------------------------------+
+| Name                           | Gols::                            |
+| Alice                          |- play card game everywhere        |
+|                                |     she wants                     |
+|                                |- Play card game with friends      |
+|                                |- Find more friends who interested |
+|                                |     in playing card game          |
+|                                |- Find a new game playing with     |
+|                                |    cards.                         |
+|                                |                                   |
++--------------------------------+ Frustrations::                    |
+| Facts                          |- Can’t play card game everywhere  |
+|- Age：23                       |    because of material limitation |
+|- Job: college student          |- Feel bored with the card game    |
+|- Status: Single                |    she already played a lot       |
+|- Location: New York            |- Not too many friends             |
+|- Hobby:playing games           |    interested in card game        |
+|         watch tv programs      |                                   |                          
+|                                |                                   |
+|                                |                                   |
++--------------------------------+-----------------------------------+
+| Behavior:                                                          |
+|- Go to school                                                      |
+|- Doing homework                                                    |
+|- Do part-time job at a library                                     |
+|- Playing competitive game                                          |
+|- Playing tradition card game with family                           |
+|                                                                    |
++--------------------------------------------------------------------+
+
